@@ -128,6 +128,8 @@ const BANNED_WORDS = [
     'https://www.shimz.co.jp/',
     'エンジニア',
     'Python',
+    'Elon','Musk','elon','musk',
+    
 
 
 
